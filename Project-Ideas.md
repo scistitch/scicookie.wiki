@@ -12,16 +12,15 @@ the GitHub issue tracker (after discussing with the mentors) to work on them.
 This project can include:
 
 - Fixing the truncated input in CLI.
+- Add a profile focused on ds/ai
+- Add link to communication tool
+- Add link to donation platform
+- Add support for nox
 
 ### Tasks
 
 - https://github.com/osl-incubator/scicookie/issues/194
-- https://github.com/osl-incubator/scicookie/issues/195
-- https://github.com/osl-incubator/scicookie/issues/180
-- https://github.com/osl-incubator/scicookie/issues/178
-- https://github.com/osl-incubator/scicookie/issues/186
-- https://github.com/osl-incubator/scicookie/issues/143
-- https://github.com/osl-incubator/scicookie/issues/172
+
 
 ### Expected Outcomes
 
@@ -41,4 +40,8 @@ This project can include:
 
 ### References
 
-- TBD
+- https://github.com/osl-incubator/scicookie/issues/194
+- https://github.com/osl-incubator/scicookie/issues/335
+- https://github.com/osl-incubator/scicookie/issues/336
+- https://github.com/osl-incubator/scicookie/issues/337
+- https://github.com/osl-incubator/scicookie/issues/338
