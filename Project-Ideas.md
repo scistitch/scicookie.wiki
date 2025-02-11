@@ -14,7 +14,7 @@ The current proposal aims to improve SciCookie, adding useful links and tools to
 
 ### Tasks
 
-- Fixing the truncated input in CLI.
+- Fix the truncated input in CLI.
 - Add a profile focused on ds/ai
 - Add link to communication platforms
 - Add link to donation platform
