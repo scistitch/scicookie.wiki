@@ -1,5 +1,6 @@
 # SciCookie
 
+* Documentation: https://osl-incubator.github.io/scicookie
 * License: BSD 3 Clause: https://github.com/osl-incubator/scicookie/blob/main/LICENSE
 * Code of Conduct: https://github.com/osl-incubator/scicookie/blob/main/CODE_OF_CONDUCT.md
 
