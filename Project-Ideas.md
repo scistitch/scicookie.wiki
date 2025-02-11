@@ -7,34 +7,33 @@
 
 ### Abstract
 
-Scicookie is under active development and the applicants can pick up issues from
-the GitHub issue tracker (after discussing with the mentors) to work on them.
-This project can include:
+SciCookie creates projects from project templates and is based on Cookiecutter. It serves as an initial structure which can be used by beginners as well as full-fledged developers to simplify the project creation process and save considerable amount of time. SciCookie enables projects with an initial layout that includes recommended tools, workflows, and project structure.
 
-- Fixing the truncated input in CLI.
-- Add a profile focused on ds/ai
-- Add link to communication tool
-- Add link to donation platform
-- Add support for nox
+The current proposal aims to improve SciCookie, adding useful links and tools to the community, adding a profile focused on ai/ds developers, and fixing issues with the CLI.
 
 ### Tasks
 
-- https://github.com/osl-incubator/scicookie/issues/194
-
+- Fixing the truncated input in CLI.
+- Add a profile focused on ds/ai
+- Add link to communication platforms
+- Add link to donation platform
+- Add support for nox
 
 ### Expected Outcomes
 
 - Implement the assigned tasks
 - Add and update documentation for the new implementation
 - Add proper tests for the new implementation
-- Create a blog post for each new implementation
+- Create a blog post about the work done
 
 ### Details
 
 - Prerequisites:
-    - Python
-    - Object-oriented programming (OOP)
-    - YAML
+    - Python (Intermediate level)
+    - YAML and JSON
+    - Cookiecutter (beginning level)
+    - nox (beginning level)
+    - typer (beginning level)
 - Expected Time: 350 hours
 - Potential Mentor(s): Saransh Chopra, Ivan Ogasawara, Anavelyz Perez, Yurely Camacho
 
